@@ -3,6 +3,7 @@ import joblib
 import numpy as np
 
 app = Flask(__name__)
+print("Welcome...!!")
 
 # Load model, vectorizer, and label encoder
 model = joblib.load("sarcasm_model.pkl")
